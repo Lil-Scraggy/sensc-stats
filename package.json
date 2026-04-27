@@ -1,0 +1,27 @@
+{
+  "name": "sensc-stats",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.7.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@vueuse/nuxt": "^14.2.1",
+    "dayjs-nuxt": "^2.1.11",
+    "echarts": "^6.0.0",
+    "nuxt": "^4.4.2",
+    "nuxt-echarts": "^1.0.1",
+    "pinia": "^3.0.4",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.33",
+    "vue-echarts": "^8.0.1",
+    "vue-router": "^5.0.6"
+  }
+}
